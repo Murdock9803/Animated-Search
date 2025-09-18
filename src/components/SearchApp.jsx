@@ -128,7 +128,7 @@ export default function SearchApp() {
             {loading ? 
               <div className="spinner" aria-hidden />
               :
-              <div className="search-icon"><img src="../assets/search-icon.svg" alt="" /></div>
+              <div className="search-icon"><img src={new URL('../assets/search-icon.svg', import.meta.url).href} alt="" /></div>
             }
             <div className="inputbox">
               <input
@@ -145,7 +145,7 @@ export default function SearchApp() {
             {
               !expanded ?
                 <div className="quickaccess">
-                  <img src="../assets/s-key.png" alt="" />
+                  <img src={new URL('../assets/s-key.png', import.meta.url).href} alt="" />
                   <p>quick access</p>
                 </div>
                 :
@@ -195,7 +195,7 @@ export default function SearchApp() {
                   }}
                   aria-label="settings"
                 >
-                  <img className="settings-icon" src="../assets/settings.svg" alt="" />
+                  <img className="settings-icon" src={new URL('../assets/settings.svg', import.meta.url).href} alt="" />
                 </button>
                 {showSettings && (
                   <div className="settings-pop">
@@ -280,7 +280,7 @@ export default function SearchApp() {
                         style={{ cursor: "pointer", position: "relative" }}
                         title="Copy link to an amazing site"
                       >
-                        <img src="../assets/link.png" alt="Copy link" />
+                        <img src={new URL('../assets/link.png', import.meta.url).href} alt="" />
                         {copiedText === ('https://murdock9803.github.io/Ayush-Portfolio/') && (
                           <span
                             style={{
@@ -308,7 +308,7 @@ export default function SearchApp() {
                         style={{ cursor: "pointer" }}
                         title="Open an amazing site in a new tab"
                       >
-                        <img src="../assets/new-tab.png" alt="Open in new tab" />
+                        <img src={new URL('../assets/new-tab.png', import.meta.url).href} alt="" />
                         <p>New Tab</p>
                       </div>
                     </div>
