@@ -128,7 +128,7 @@ export default function SearchApp() {
             {loading ? 
               <div className="spinner" aria-hidden />
               :
-              <div className="search-icon"><img src="/src/assets/search-icon.svg" alt="" /></div>
+              <div className="search-icon"><img src="../assets/search-icon.svg" alt="" /></div>
             }
             <div className="inputbox">
               <input
@@ -145,7 +145,7 @@ export default function SearchApp() {
             {
               !expanded ?
                 <div className="quickaccess">
-                  <img src="/src/assets/s-key.png" alt="" />
+                  <img src="../assets/s-key.png" alt="" />
                   <p>quick access</p>
                 </div>
                 :
@@ -195,7 +195,7 @@ export default function SearchApp() {
                   }}
                   aria-label="settings"
                 >
-                  <img className="settings-icon" src="/src/assets/settings.svg" alt="" />
+                  <img className="settings-icon" src="../assets/settings.svg" alt="" />
                 </button>
                 {showSettings && (
                   <div className="settings-pop">
@@ -280,7 +280,7 @@ export default function SearchApp() {
                         style={{ cursor: "pointer", position: "relative" }}
                         title="Copy link to an amazing site"
                       >
-                        <img src="/src/assets/link.png" alt="Copy link" />
+                        <img src="../assets/link.png" alt="Copy link" />
                         {copiedText === ('https://murdock9803.github.io/Ayush-Portfolio/') && (
                           <span
                             style={{
@@ -308,7 +308,7 @@ export default function SearchApp() {
                         style={{ cursor: "pointer" }}
                         title="Open an amazing site in a new tab"
                       >
-                        <img src="/src/assets/new-tab.png" alt="Open in new tab" />
+                        <img src="../assets/new-tab.png" alt="Open in new tab" />
                         <p>New Tab</p>
                       </div>
                     </div>
