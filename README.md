@@ -1,0 +1,1 @@
+This is a clean and smooth Search UI, with various finctionalities like skeleton loading, dropdowns, transitions, search results, etc..
